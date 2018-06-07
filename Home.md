@@ -10,10 +10,12 @@ There are 2 primary use cases where this tool makes sense.
 **Building a collection of components** that need to share state but have no direct 'line of sight' between the component relationships (ie most likely from using `slot`).
 
 
-1. Getting started
-   - Create a Tunnel
-   - Create an entry point
-2. Prop Consumption
-   - In Render Consumer
-   - Higher Order Functional Component
-   - Prop Injection
+- [Getting started](Getting-started)
+   1. [Create a Tunnel.](Getting-started#1-create-a-tunnel)
+   2. [Pass state to the Tunnel's Provider Component.](Getting-started#2-pass-state-to-the-tunnls-provider-component)
+   3. [Place your state consumption points.](Getting-started#3-place-your-state-consumption-points)
+
+- API Documentation
+   - [createProviderConsumer](createProviderConsumer)
+   - [Provider Component](Provider-Component)
+   - [Consumer Component](Consumer-Component)
