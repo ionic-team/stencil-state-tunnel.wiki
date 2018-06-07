@@ -1,8 +1,8 @@
 ### Overview
 
-1. Create a Tunnel.
-2. Place your tunnel entry.
-3. Place your tunnel exit points.
+1. [Create a Tunnel.](#1-create-a-tunnel)
+2. [Pass state to the Tunnel's Provider Component.](#2-pass-state-to-the-tunnls-provider-component)
+3. [Place your state consumption points.](#3-place-your-state-consumption-points)
 
 
 ### 1. Create a Tunnel.
