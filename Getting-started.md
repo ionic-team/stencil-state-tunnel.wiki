@@ -24,7 +24,9 @@ export interface State {
 export default createProviderConsumer<State>({
     message: 'Hello!'
   },
-  (subscribe, child) => <context-consumer subscribe={subscribe} renderer={child} />
+  (subscribe, child) => (
+    <context-consumer subscribe={subscribe} renderer={child} />
+  )
 );
 ```
 
