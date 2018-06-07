@@ -32,11 +32,11 @@ export default createProviderConsumer<State>({
 
 ### 2. Place your tunnel entry.
 Usually this will be at the top of your component tree. Think of this as a way to take state from this
-component and then make it availabel to components further down the tree.
+component and then make it available to components further down the tree.
 
 `./components/my-app.tsx`
 ```jsx
-import Tunnel from './data/message.ts';
+import Tunnel from './data/message.ts'; // Import the Tunnel
 
 @Component({
   tag: 'my-app',
@@ -82,7 +82,7 @@ You can then create an exit point any where within your component tree that live
 `./components/way-down-child.tsx`
 ```jsx
 import { Component } from '@stencil/core';
-import Tunnel from './data/message.ts';
+import Tunnel from './data/message.ts'; // Import the tunnel
 
 @Component({
   tag: 'way-down-child',
