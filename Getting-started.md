@@ -39,7 +39,7 @@ component and then make it available to components further down the tree. That i
 ```jsx
 // Filename: './components/my-app.tsx'
 
-import Tunnel from './data/message.ts'; // Import the Tunnel
+import Tunnel from './data/message'; // Import the Tunnel
 
 @Component({
   tag: 'my-app',
@@ -87,7 +87,7 @@ You can then create an exit point anywhere within your component tree that lives
 // Filename: './components/way-down-child.tsx'
 
 import { Component } from '@stencil/core';
-import Tunnel from './data/message.ts'; // Import the tunnel
+import Tunnel from './data/message'; // Import the tunnel
 
 @Component({
   tag: 'way-down-child',
