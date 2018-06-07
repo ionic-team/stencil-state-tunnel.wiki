@@ -13,7 +13,8 @@ to copy and paste this. 'context-consumer' is a component that is included in th
 
 
 ```jsx
-// ./data/message.tsx
+// Filename: './data/message.tsx'
+
 import { createProviderConsumer } from '@stencil/state-tunnel';
 
 export interface State {
@@ -29,13 +30,15 @@ export default createProviderConsumer<State>({
   )
 );
 ```
+<br/>
 
 ### 2. Pass state to the tunnel's Provider Component.
 Usually this will be at the top of your component tree. Think of this as a way to take state from this
 component and then make it available to components further down the tree.
 
-`./components/my-app.tsx`
 ```jsx
+// Filename: './components/my-app.tsx'
+
 import Tunnel from './data/message.ts'; // Import the Tunnel
 
 @Component({
@@ -75,12 +78,14 @@ export class MyApp {
   }
 }
 ```
+<br/>
 
 ### 3. Place your state consumption points.
 You can then create an exit point anywhere within your component tree that lives below the `Tunnel.Provider`. In this case we are accessing the state using a [Consumer Component](Consumer-Component). There are other approaches to consuming the information but in most cases within an application you will use a Consumer Component.
 
-`./components/way-down-child.tsx`
 ```jsx
+// Filename: './components/way-down-child.tsx'
+
 import { Component } from '@stencil/core';
 import Tunnel from './data/message.ts'; // Import the tunnel
 
