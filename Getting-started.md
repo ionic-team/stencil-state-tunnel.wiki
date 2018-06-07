@@ -32,7 +32,7 @@ export default createProviderConsumer<State>({
 
 ### 2. Place your tunnel entry.
 Usually this will be at the top of your component tree. Think of this as a way to take state from this
-component and then push it down components further down the tree.
+component and then make it availabel to components further down the tree.
 
 `./components/my-app.tsx`
 ```jsx
