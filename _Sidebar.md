@@ -1,8 +1,8 @@
 # Getting started
 - [Overview](Getting-started)
-1. [Create a Tunnel.](Getting-started#1-create-a-tunnel)
-2. [Pass state to the Tunnel's Provider Component.](Getting-started#2-pass-state-to-the-tunnls-provider-component)
-3. [Place your state consumption points.](Getting-started#3-place-your-state-consumption-points)
+- [Create a Tunnel.](Getting-started#1-create-a-tunnel)
+- [Pass state to the Tunnel's Provider Component.](Getting-started#2-pass-state-to-the-tunnls-provider-component)
+- [Place your state consumption points.](Getting-started#3-place-your-state-consumption-points)
 
 # API Documentation
 - [createProviderConsumer](createProviderConsumer)
