@@ -7,7 +7,7 @@
 
 ### 1. Create a tunnel.
 
-Define the structure of data to be passed through the tunnel.  Also provide a default value to the tunnel.
+Define the structure of data to be passed through the tunnel. The first argument of [createProviderConsumer](createProviderConsumer) is a default value.
 The first argument is the default value and the second argument is how the consumer works.  Mostly you will just need
 to copy and paste this. 'context-consumer' is a component that is included in this package.
 
@@ -33,8 +33,8 @@ export default createProviderConsumer<State>({
 <br/>
 
 ### 2. Pass state to the tunnel's Provider Component.
-Usually this will be at the top of your component tree. Think of this as a way to take state from this
-component and then make it available to components further down the tree.
+Usually this will be at the top of your component tree. Think of this as a way to take state from the parent
+component and then make it available to components further down the tree. That is essentially what the [Provider Component](Provider-Component) does.
 
 ```jsx
 // Filename: './components/my-app.tsx'
