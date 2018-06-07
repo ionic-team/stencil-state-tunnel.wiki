@@ -30,7 +30,7 @@ export default createProviderConsumer<State>({
 );
 ```
 
-### 2. Place your tunnel entry.
+### 2. Pass state to the Provider Component.
 Usually this will be at the top of your component tree. Think of this as a way to take state from this
 component and then make it available to components further down the tree.
 
@@ -76,8 +76,8 @@ export class MyApp {
 }
 ```
 
-### 3. Place your tunnel exit points.
-You can then create an exit point any where within your component tree that lives below the Tunnel.Provider.
+### 3. Place your consumption points.
+You can then create an exit point anywhere within your component tree that lives below the `Tunnel.Provider`. In this case we are accessing the state using a [Consumer Component](Consumer-Component). There are other approaches to consuming the information but in most cases within an application you will use a Consumer Component.
 
 `./components/way-down-child.tsx`
 ```jsx
