@@ -1,6 +1,6 @@
 ```jsx
 import { Component } from '@stencil/core';
-import Tunnel from './data/message.ts'; // Import the tunnel
+import Tunnel from './data/message'; // Import the tunnel
 
 @Component({
   tag: 'way-down-child',
