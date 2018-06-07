@@ -1,5 +1,5 @@
 ```jsx
-import Tunnel from './data/message.ts'; // Import the Tunnel
+import Tunnel from './data/message'; // Import the Tunnel
 
 @Component({
   tag: 'my-app',
